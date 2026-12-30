@@ -73,7 +73,7 @@
 | **MiceHole** | ChatGPT 对话模式 + 自托管 Windows MCP 工具，支持读取文件、运行命令与实际工程验证；不依赖额外的编码模型 API。 | [项目说明](https://github.com/ndshuge/micehole) · [V3 Release](https://github.com/ndshuge/micehole/releases/tag/v3.0.0) |
 | **哦，木木金金棋** | 有地图工坊、本地 AI 对手与独立训练实验的原创策略棋。 | [在线开局](https://ndshuge.github.io/oh-mumujinjin/) · [项目说明](https://github.com/ndshuge/oh-mumujinjin) |
 | **SHUGE PROJECT ATLAS** | 真实作品状态、展示入口与开发进度统一分类。 | [探索作品地图](https://ndshuge.github.io/ndshuge-galaxy/project-atlas/) |
-| **山河为证** | 长征主题互动叙事公开预览，附第三方素材授权说明。 | [展览介绍](https://github.com/ndshuge/shanhe-preview#readme) |
+| **山河为证** | 长征主题互动叙事公开预览，附第三方素材授权说明。 | [在线体验](https://ndshuge.github.io/ndshuge-galaxy/shanhe/) · [说明](https://github.com/ndshuge/ndshuge-galaxy/tree/main/shanhe#readme) |
 
 <sub>本机实验、公开预览和正式发布是不同阶段；各项目的功能和验收以相应仓库说明为准。</sub>
 
@@ -96,7 +96,7 @@
 ### 更多入口
 
 - **[游戏厅](https://ndshuge.github.io/ndshuge-galaxy/game-hall/)**：多个无需安装的浏览器游戏
-- **[重力花园](https://ndshuge.github.io/gravity-garden/)**：交互式物理沙盒
+- **[重力花园](https://ndshuge.github.io/ndshuge-galaxy/game-hall/games/gravity-garden/)**：交互式物理沙盒
 - **[数学与数字艺术实验](https://ndshuge.github.io/ndshuge-galaxy/art/)**：图形、交互与可视化
 - **[GitHub 仓库](https://github.com/ndshuge?tab=repositories)**：项目源码、更新记录与技术实践
 
