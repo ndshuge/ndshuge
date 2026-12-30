@@ -66,6 +66,17 @@
 </tr>
 </table>
 
+### 个人主页 · 四种风格名片
+
+统一选择入口：**[鼠哥名片 · 四种个人介绍](https://ndshuge.github.io/ndshuge-galaxy/profiles/)**
+
+| 主页风格 | 亮点 | 在线入口 | 独立仓库 |
+| --- | --- | --- | --- |
+| **小小宇宙** | 3D 小镇与个人作品漫游（含经典视图） | [星系入口](https://ndshuge.github.io/ndshuge-galaxy/profiles/little-universe/) · [独立站](https://ndshuge.github.io/shuge-little-universe/) | [shuge-little-universe](https://github.com/ndshuge/shuge-little-universe) |
+| **好奇心引力场** | 电影感植物星球与星辰锻造主页 | [星系入口](https://ndshuge.github.io/ndshuge-galaxy/profiles/odyssey/) | 已收口至星系（原仓私有归档） |
+| **谐振 · Resonance** | 轻量声光交互个人介绍 | [星系入口](https://ndshuge.github.io/ndshuge-galaxy/profiles/resonance/) · [独立站](https://ndshuge.github.io/shuge-resonance/) | [shuge-resonance](https://github.com/ndshuge/shuge-resonance) |
+| **我把自己流片了** | 零依赖手写 WebGL2 可缩放硅晶圆主页 | [星系入口](https://ndshuge.github.io/ndshuge-galaxy/profiles/tapeout/) · [独立站](https://ndshuge.github.io/shuge-tapeout/) | [shuge-tapeout](https://github.com/ndshuge/shuge-tapeout) |
+
 ### 更多值得探索的项目
 
 | 作品 | 核心亮点 | 入口 |
@@ -97,6 +108,10 @@
 
 - **[游戏厅](https://ndshuge.github.io/ndshuge-galaxy/game-hall/)**：多个无需安装的浏览器游戏
 - **[重力花园](https://ndshuge.github.io/ndshuge-galaxy/game-hall/games/gravity-garden/)**：交互式物理沙盒
+- **[Focus Deck](https://ndshuge.github.io/ndshuge-galaxy/focus-deck/)**：专注计时、任务与学习统计
+- **[晴间天气](https://ndshuge.github.io/ndshuge-galaxy/qingjian-weather/)**：实时天气与 7 天预报
+- **[Engineering Observatory](https://ndshuge.github.io/ndshuge-galaxy/engineering-observatory/)**：工程趋势观察站
+- **[Vision Lab Viewer](https://ndshuge.github.io/ndshuge-galaxy/vision-lab-viewer/)**：加密 AI 美术展厅查看器
 - **[数学与数字艺术实验](https://ndshuge.github.io/ndshuge-galaxy/art/)**：图形、交互与可视化
 - **[GitHub 仓库](https://github.com/ndshuge?tab=repositories)**：项目源码、更新记录与技术实践
 
