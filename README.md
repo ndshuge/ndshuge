@@ -7,7 +7,7 @@
 把想法做成能打开、能操作、能探索的东西。
 **Build things you can play, learn from, and question.**
 
-[探索作品星系](https://ndshuge.github.io/ndshuge-galaxy/) · [打开游戏厅](https://ndshuge.github.io/ndshuge-game/) · [体验鼠哥学院](https://ndshuge.github.io/ndshuge-academy/) · [查看所有仓库](https://github.com/ndshuge?tab=repositories)
+[探索作品星系](https://ndshuge.github.io/ndshuge-galaxy/) · [打开游戏厅](https://ndshuge.github.io/ndshuge-galaxy/game-hall/) · [体验鼠哥学院](https://ndshuge.github.io/ndshuge-galaxy/academy/) · [查看所有仓库](https://github.com/ndshuge?tab=repositories)
 
 </div>
 
@@ -30,37 +30,37 @@
 </td>
 <td width="50%" valign="top">
 
-<a href="https://ndshuge.github.io/ndshuge-academy/"><img src="assets/academy.png" alt="鼠哥学院五院门户的真实浏览器截图"></a>
+<a href="https://ndshuge.github.io/ndshuge-galaxy/academy/"><img src="assets/academy.png" alt="鼠哥学院五院门户的真实浏览器截图"></a>
 
-**[鼠哥学院 · Interactive Academy](https://ndshuge.github.io/ndshuge-academy/)**
+**[鼠哥学院 · Interactive Academy](https://ndshuge.github.io/ndshuge-galaxy/academy/)**
 
 微积分、Python、C 语言、芯片与大学物理的互动学习门户。通过讲解、题目、代码和可操作页面探索知识。
 
-[在线学习](https://ndshuge.github.io/ndshuge-academy/) · [查看源码](https://github.com/ndshuge/ndshuge-academy)
+[在线学习](https://ndshuge.github.io/ndshuge-galaxy/academy/) · [查看源码](https://github.com/ndshuge/ndshuge-galaxy/tree/main/academy)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://ndshuge.github.io/ndshuge-game/games/lumen-siege/"><img src="assets/lumen.png" alt="LUMEN SIEGE 像素生存游戏的真实浏览器截图"></a>
+<a href="https://ndshuge.github.io/ndshuge-galaxy/game-hall/games/lumen-siege/"><img src="assets/lumen.png" alt="LUMEN SIEGE 像素生存游戏的真实浏览器截图"></a>
 
-**[LUMEN SIEGE · 光核围城](https://ndshuge.github.io/ndshuge-game/games/lumen-siege/)**
+**[LUMEN SIEGE · 光核围城](https://ndshuge.github.io/ndshuge-galaxy/game-hall/games/lumen-siege/)**
 
-浏览器像素生存游戏，拥有怪物、升级系统和自动化测试。它是 [鼠哥游戏厅](https://ndshuge.github.io/ndshuge-game/) 15 款小游戏中的一款。
+浏览器像素生存游戏，拥有怪物、升级系统和自动化测试。它是 [鼠哥游戏厅](https://ndshuge.github.io/ndshuge-galaxy/game-hall/) 15 款小游戏中的一款。
 
-[开始游戏](https://ndshuge.github.io/ndshuge-game/games/lumen-siege/) · [查看合集](https://github.com/ndshuge/ndshuge-game)
+[开始游戏](https://ndshuge.github.io/ndshuge-galaxy/game-hall/games/lumen-siege/) · [查看合集](https://github.com/ndshuge/ndshuge-galaxy/tree/main/game-hall)
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://ndshuge.github.io/ndshuge-classnote/"><img src="assets/classnote.png" alt="课堂总结应用引导页的真实浏览器截图"></a>
+<a href="https://ndshuge.github.io/ndshuge-galaxy/classnote/"><img src="assets/classnote.png" alt="课堂总结应用引导页的真实浏览器截图"></a>
 
-**[Classnote · 课堂总结](https://ndshuge.github.io/ndshuge-classnote/)**
+**[Classnote · 课堂总结](https://ndshuge.github.io/ndshuge-galaxy/classnote/)**
 
 把课程记录整理为结构化笔记。支持手动管理、导出备份，以及可选的 AI 总结与账号同步。
 
-[打开工具](https://ndshuge.github.io/ndshuge-classnote/) · [查看源码](https://github.com/ndshuge/ndshuge-classnote)
+[打开工具](https://ndshuge.github.io/ndshuge-galaxy/classnote/) · [查看源码](https://github.com/ndshuge/ndshuge-galaxy/tree/main/classnote)
 
 </td>
 </tr>
@@ -72,7 +72,7 @@
 | --- | --- | --- |
 | **MiceHole** | ChatGPT 对话模式 + 自托管 Windows MCP 工具，支持读取文件、运行命令与实际工程验证；不依赖额外的编码模型 API。 | [项目说明](https://github.com/ndshuge/micehole) · [V3 Release](https://github.com/ndshuge/micehole/releases/tag/v3.0.0) |
 | **哦，木木金金棋** | 有地图工坊、本地 AI 对手与独立训练实验的原创策略棋。 | [在线开局](https://ndshuge.github.io/oh-mumujinjin/) · [项目说明](https://github.com/ndshuge/oh-mumujinjin) |
-| **SHUGE PROJECT ATLAS** | 真实作品状态、展示入口与开发进度统一分类。 | [探索作品地图](https://ndshuge.github.io/shuge-project-atlas/) |
+| **SHUGE PROJECT ATLAS** | 真实作品状态、展示入口与开发进度统一分类。 | [探索作品地图](https://ndshuge.github.io/ndshuge-galaxy/project-atlas/) |
 | **山河为证** | 长征主题互动叙事公开预览，附第三方素材授权说明。 | [展览介绍](https://github.com/ndshuge/shanhe-preview#readme) |
 
 <sub>本机实验、公开预览和正式发布是不同阶段；各项目的功能和验收以相应仓库说明为准。</sub>
@@ -95,7 +95,7 @@
 
 ### 更多入口
 
-- **[游戏厅](https://ndshuge.github.io/ndshuge-game/)**：多个无需安装的浏览器游戏
+- **[游戏厅](https://ndshuge.github.io/ndshuge-galaxy/game-hall/)**：多个无需安装的浏览器游戏
 - **[重力花园](https://ndshuge.github.io/gravity-garden/)**：交互式物理沙盒
 - **[数学与数字艺术实验](https://ndshuge.github.io/ndshuge-galaxy/art/)**：图形、交互与可视化
 - **[GitHub 仓库](https://github.com/ndshuge?tab=repositories)**：项目源码、更新记录与技术实践
